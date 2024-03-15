@@ -2,7 +2,7 @@
 command = "npm run build"
 publish = "build"
 base = "/"
-[[redirects]] I
+[[redirects]]
 from = "/*"
 to = "index.html"
 status = 200
